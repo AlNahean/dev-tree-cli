@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Production Build
+dist/
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
